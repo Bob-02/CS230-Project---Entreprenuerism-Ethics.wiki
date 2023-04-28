@@ -87,7 +87,7 @@ IDEA World Fitness Convention: https://www.ideafit.com/fitness-conferences/idea-
 FIBO: https://www.fibo.com/en/  
 American College of Sports Medicine's Annual Meeting: https://www.acsm.org/acsm-membership/regional-chapters/acsm-chapters/annualmeeting
 
-## Teams
+## Team
 ### Phu Pham
 Co-Founder / Software engineer and Marketing
   
