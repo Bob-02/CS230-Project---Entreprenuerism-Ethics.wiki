@@ -1,6 +1,9 @@
 ## Business Plan
 # Health Harvest
 ## Long-Term Vision Statement
+To create the ultimate fitness and health tracking app with a strong privacy focused model. All user data by default is encrypted and stored locally on the users device with revenue sharing monetization of user data only when the user shares it with us. As a part of our core values, we want complete transparency between us and our users. 
+
+
 ### 1. Goals
 1. Develop a comprehensive health app that integrates various health aspects, such as nutrition tracking, supplement management, meal planning, exercise data capture, and user-reported body composition information, providing users with a complete health data aggregator.
 2. Uphold strict data privacy and security protocols, ensuring that users have full control over their data, understanding how it is used, and having the ability to delete it at any time.
