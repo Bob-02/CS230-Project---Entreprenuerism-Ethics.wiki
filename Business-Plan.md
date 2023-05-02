@@ -106,6 +106,11 @@ Co-Founder / Software engineer and Treasurer
   
 Kosta Nikolaou is a computer science student at California State University, East Bay (CSUEB) who has always been fascinated by technology. From a young age, Kosta showed a natural inclination towards computers and problem-solving, which ultimately led him to pursue a degree in computer science. In an attempt to better his own fitness journey, he set out with his classmates to create the ultimate fitness tracking app. This culminated in the founding of Health Harvest. He strives to make his dream a reality. 
 
+### Eakjot Hundal
+Co-Founder / Software engineer and Recruiting
+  
+Eakjot Hundal is a senior computer science major at Cal State East Bay who discovered his passion for technology early on in life. His interest in computers was sparked when his parents operated a business from their home, providing him with ample opportunities to explore and tinker with their devices whenever they were unoccupied. Eakjot's passion for technology was matched only by his enthusiasm for sports, which played a significant role in his upbringing. This passion led him to eagerly join forces to create Health Harvest.
+
 
 ## Strategy
 Closest Potential Competitor: MyFitnessPal  
